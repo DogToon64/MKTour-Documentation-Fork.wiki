@@ -1,4 +1,4 @@
-# **Note**: This is a clone of MKTour-Documentation's wiki. For the real deal, go [here](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/wiki).
+# **Note**: This is a clone of MKTour-Documentation's wiki and may become outdated over time. For the real deal, go [here](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/wiki).
 
 Welcome to the Mario Kart Documentation wiki!
 
