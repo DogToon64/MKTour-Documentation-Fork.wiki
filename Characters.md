@@ -15,7 +15,7 @@
 | | | Koopa Troopa | Triple Green Shells | | | |
 | | | Shy Guy | Double Bob-ombs | | | |
 | | | Dry Bones | Triple Green Shells | | | |
-| | | Iggy | Triple Green Shells | | | |
+| | Iggy | [Iggy](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/main/Characters/Iggy) | Triple Green Shells | Medium | Tokyo Tour | |
 | | | Larry | Boomerang Flower | | | | 
 | | | Lemmy | Bubble | | | |
 | | | Ludwig | Dash Ring | | | |
