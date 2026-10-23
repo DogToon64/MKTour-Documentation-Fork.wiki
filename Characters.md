@@ -140,7 +140,7 @@
 | | | Mario (Baseball) | Mushroom Cannon | | | |
 | | | Peach (Happi) | Lucky Seven | | | |
 | | | Penguin Mario | Ice Flower | | | |
-| | | Yoshi (Kangaroo) | Boomerang Flower | | | | 
+| 119 | YoshiKangaroo | [Yoshi (Kangaroo)](https://github.com/Mario-Kart-Tour-Preservation-Project/MKTour-Documentation/blob/main/Characters/Yoshi%20(Kangaroo)) | Boomerang Flower | Medium | Sydney Tour | | 
 | | | Tanooki Mario | Super Leaf | | | |
 | | | Tanooki Rosalina | Super Leaf | | | |
 | | | Mario (Stellaview) | Lucky Seven | | | |
